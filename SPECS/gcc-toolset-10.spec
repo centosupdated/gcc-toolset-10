@@ -4,7 +4,7 @@
 
 Summary: Package that installs %scl
 Name: %scl_name
-Version: 10.0
+Version: 10.1
 Release: 0%{?dist}
 License: GPLv2+
 Group: Applications/File
@@ -186,5 +186,8 @@ if [ $1 = 0 ]; then
 fi
 
 %changelog
+* Tue Sep 29 2020 Marek Polacek <polacek@redhat.com> - 10.1.0
+- update to 10.1 (#1878889)
+
 * Wed May 13 2020 Marek Polacek <polacek@redhat.com> - 10.0.0
 - new package
